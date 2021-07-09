@@ -1,2 +1,1 @@
-Download this Thingy |
-                    \/
+Download this Thingy \/
